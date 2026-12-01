@@ -1,0 +1,6 @@
+{
+  "name": "GêmeosGames",
+  "description": "Portal oficial do canal GêmeosGames com catálogo de vídeos estilo YouTube e Netflix, notícias de games, sistema de comentários integrado e fórum dedicado para a comunidade de inscritos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
